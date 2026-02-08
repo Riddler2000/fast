@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دورة حياة الطفيلي</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fdf2e9;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #d35400;
+        }
+
+        .cycle-steps {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .step {
+            background: #fae5d3;
+            padding: 10px;
+            margin: 5px;
+            border-radius: 8px;
+            width: 20%;
+            min-width: 120px;
+        }
+
+        .activity-box {
+            background-color: #e8daef;
+            border: 2px dashed #8e44ad;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            background-color: #8e44ad;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        .btn:hover {
+            background-color: #732d91;
+        }
+
+        .nav-links {
+            margin-top: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #d35400;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🔄 مفهوم دورة حياة الطفيلي</h1>
+        <p>هي المراحل التي يمر بها الطفيلي منذ خروجه من العائل وحتى عودته للإصابة مرة أخرى.</p>
+
+        <div class="cycle-steps">
+            <div class="step">1. البيوض/الأكياس<br>(Eggs/Cysts)</div>
+            <div class="step">2. مرحلة النمو<br>(Larval stages)</div>
+            <div class="step">3. مرحلة العدوى<br>(Infective stage)</div>
+            <div class="step">4. مرحلة النضج<br>(Adult stage)</div>
+        </div>
+
+        <!-- نشاط الشريحة 13: سؤال تفكير جماعي -->
+        <div class="activity-box">
+            <h2>🧠 نشاط تفكير جماعي</h2>
+            <p><strong>أي نوع من الطفيليات تعتقد أنه الأخطر؟ ولماذا؟</strong></p>
+
+            <div id="options">
+                <button class="btn" onclick="checkAnswer('الديدان')">الديدان (Worms)</button>
+                <button class="btn" onclick="checkAnswer('الأوليات')">الأوليات (Protozoa)</button>
+                <button class="btn" onclick="checkAnswer('الحشرات')">الحشرات الناقلة</button>
+            </div>
+
+            <p id="result" style="margin-top: 15px; font-weight: bold;"></p>
+        </div>
+
+        <div class="nav-links">
+            <a href="page1.html">&rarr; الصفحة السابقة</a> |
+            <span>الصفحة 2</span> |
+            <a href="page3.html">الانتقال للصفحة التالية (طرق الانتقال) &larr;</a>
+        </div>
+    </div>
+
+    <script>
+        function checkAnswer(type) {
+            let msg = "";
+            if (type === 'الديدان') msg = "الديدان تسبب مشاكل مزمنة وسوء تغذية، وهي إجابة قوية!";
+            if (type === 'الأوليات') msg = "الأوليات مثل الملاريا تقتل الملايين سنويًا، قد تكون هي الأخطر فعلاً!";
+            if (type === 'الحشرات') msg = "الحشرات هي الناقل الرئيسي للأمراض الخطيرة، القضاء عليها يمنع المرض.";
+
+            document.getElementById('result').innerText = "لقد اخترت: " + type + ". " + msg;
+        }
+    </script>
+
+</body>
+
+</html>

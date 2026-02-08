@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مقدمة عن الطفيليات</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f8ff;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #2c3e50;
+        }
+
+        .info-box {
+            background-color: #e8f6f3;
+            border-right: 5px solid #1abc9c;
+            padding: 15px;
+            margin: 20px 0;
+            text-align: right;
+        }
+
+        .activity-box {
+            background-color: #fff3cd;
+            border: 2px dashed #ffc107;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 5px;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+        }
+
+        .nav-links {
+            margin-top: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #3498db;
+            font-weight: bold;
+        }
+
+        textarea {
+            width: 80%;
+            height: 80px;
+            margin-top: 10px;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>ما هي الطفيليات؟</h1>
+
+        <div class="info-box">
+            <h3>💡 تعريف علمي</h3>
+            <p>الطفيليات هي كائنات حية تعيش على أو داخل كائن حي آخر (المضيف)، وتستمد منه الغذاء والمأوى. في هذه العلاقة
+                يستفيد الطفيلي بينما يتضرر المضيف.</p>
+            <ul>
+                <li>تستمد غذاءها بالكامل من المضيف.</li>
+                <li>تسبب أضراراً تتراوح من الطفيفة إلى الخطيرة.</li>
+            </ul>
+        </div>
+
+        <!-- نشاط الشريحة 10: سؤال جماعي -->
+        <div class="activity-box">
+            <h2>🤔 سؤال تفكير جماعي</h2>
+            <p><strong>هل تعتقد أن الطفيليات ما زالت مشكلة صحية خطيرة في عصرنا الحالي؟ ولماذا؟</strong></p>
+            <p><small>الوقت المحدد: 1 دقيقة</small></p>
+
+            <form id="activity1" onsubmit="submitAnswer(event)">
+                <label><input type="radio" name="opinion" value="yes"> نعم، ما زالت خطيرة</label>
+                <label><input type="radio" name="opinion" value="no"> لا، قلت خطورتها</label>
+                <br>
+                <textarea placeholder="اكتب سبب رأيك هنا..."></textarea>
+                <br>
+                <button type="submit" class="btn">شارك رأيك</button>
+            </form>
+            <p id="feedback1" style="display:none; color: green; font-weight: bold;">شكراً لمشاركتك! الطفيليات بالفعل
+                تعد مشكلة كبيرة خاصة في الدول النامية بسبب ضعف الخدمات الصحية.</p>
+        </div>
+
+        <div class="nav-links">
+            <span>الصفحة 1</span> |
+            <a href="page2.html">الانتقال للصفحة التالية (دورة الحياة) &larr;</a>
+        </div>
+    </div>
+
+    <script>
+        function submitAnswer(e) {
+            e.preventDefault();
+            document.getElementById('feedback1').style.display = 'block';
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الوقاية وطرق الانتقال</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e9f7ef;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #27ae60;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            text-align: right;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: #d5f5e3;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .activity-box {
+            background-color: #d6eaf8;
+            border: 2px dashed #2980b9;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        select {
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 5px;
+            width: 60%;
+        }
+
+        .btn {
+            background-color: #27ae60;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .nav-links {
+            margin-top: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #27ae60;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🛡️ درع الوقاية وطرق الانتقال</h1>
+
+        <div class="grid-container">
+            <div class="card">
+                <h3>🚫 طرق الانتقال</h3>
+                <ul>
+                    <li>الطعام والماء الملوث</li>
+                    <li>الحشرات الناقلة</li>
+                    <li>التربة الملوثة</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>✅ طرق الوقاية</h3>
+                <ul>
+                    <li>غسل اليدين بانتظام</li>
+                    <li>طهي الطعام جيداً</li>
+                    <li>مكافحة الحشرات</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- نشاط الشريحة 15: نشاط فردي ذهني -->
+        <div class="activity-box">
+            <h2>👤 نشاط فردي ذهني</h2>
+            <p><strong>أي طريقة انتقال هي الأكثر شيوعاً في مجتمعنا برأيك؟</strong></p>
+
+            <select id="transmissionMethod">
+                <option value="">-- اختر طريقة --</option>
+                <option value="food">الطعام الملوث (باعة متجولين، عدم غسل الخضار)</option>
+                <option value="water">المياه غير النظيفة</option>
+                <option value="contact">التلامس المباشر (الأيدي)</option>
+                <option value="insects">الحشرات (البعوض/الذباب)</option>
+            </select>
+            <br>
+            <button class="btn" onclick="showFeedback()">تحقق من الإجابة</button>
+
+            <p id="feedback"
+                style="display:none; margin-top: 15px; background: white; padding: 10px; border-radius: 5px;"></p>
+        </div>
+
+        <div class="nav-links">
+            <a href="page2.html">&rarr; الصفحة السابقة</a> |
+            <span>الصفحة 3 (النهاية)</span>
+        </div>
+    </div>
+
+    <script>
+        function showFeedback() {
+            var select = document.getElementById("transmissionMethod");
+            var value = select.value;
+            var feedback = document.getElementById("feedback");
+
+            if (value === "") {
+                alert("الرجاء اختيار إجابة");
+                return;
+            }
+
+            var text = "";
+            if (value === "food") text = "إجابة شائعة جداً! طعام الشارع وسوء غسل الخضروات مصدر رئيسي للديدان المعوية.";
+            else if (value === "water") text = "صحيح، المياه الملوثة تنقل الكثير من الطفيليات الأولية.";
+            else if (value === "contact") text = "فعلاً، خاصة بين الأطفال في المدارس (مثل دودة الدبوسية).";
+            else if (value === "insects") text = "بالتأكيد، الحشرات تنقل أمراضاً خطيرة كالليشمانيا والملاريا.";
+
+            feedback.style.display = "block";
+            feedback.innerText = "تحليل: " + text;
+            feedback.style.border = "1px solid #27ae60";
+        }
+    </script>
+
+</body>
+
+</html>
